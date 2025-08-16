@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: white;
+    margin: 0;
+    padding: 0;
+    background: url("bg2.jpg");
+}
+
+.container {
+    margin-top: 30px;
+}
+
+h1 {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+input[type="number"] {
+    padding: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: orange;
+    border: none;
+    padding: 8px 15px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    /* justify-items: center; */
+}
+
+button:hover {
+    background-color: darkorange;
+}
+
+.shapes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.shape {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    font-weight: bold;
+    color: white;
+    font-size: 16px;
+}
+
+/* Shape types */
+.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: violet;
+}
+
+.square {
+    width: 50px;
+    height: 50px;
+    background-color: orange;
+}
+
+.rectangle {
+    width: 80px;
+    height: 40px;
+    background-color: limegreen;
+}
+
+
